@@ -1,0 +1,21 @@
+{
+  "id": "household-research",
+  "title_vi": "Từ các thiên kiến đến câu hỏi nghiên cứu tài chính hộ gia đình",
+  "title_en": "From behavioral biases to household finance research questions",
+  "summary_vi": "Kết nối hạch toán tinh thần, quán tính và ma sát để hình thành một đề tài nghiên cứu.",
+  "summary_en": "Connecting mental accounting, inertia and friction to form a research topic.",
+  "body_vi": "## Đặt vấn đề\nTài chính hộ gia đình quan tâm đến cách các hộ lựa chọn tiêu dùng, tiết kiệm, vay nợ, bảo hiểm và đầu tư. Các khái niệm hành vi có thể bổ sung lời giải thích cho những khác biệt giữa dự đoán của mô hình và dữ liệu thực tế.\n\n## Hình thành giả thuyết\nMột nghiên cứu có thể xem xét liệu việc gắn nhãn khoản tiết kiệm theo mục tiêu có ảnh hưởng đến ý định tiết kiệm hay không. Biến giải thích là cách đặt tên tài khoản; biến kết quả có thể là mức đóng góp hoặc tần suất đóng góp.\n\n## Thiết kế nghiên cứu\nCó thể bắt đầu bằng tổng quan tài liệu, xác định khoảng trống, rồi thiết kế một khảo sát hoặc thí nghiệm với phân nhóm ngẫu nhiên. Cần xác định rõ mẫu, giả thuyết, cách đo và tiêu chí phân tích trước khi thu thập dữ liệu.\n\n## Câu hỏi mở\nBối cảnh văn hóa, mức thu nhập, khả năng tiếp cận dịch vụ tài chính có thể thay đổi tác động của các can thiệp hành vi như thế nào?",
+  "body_en": "## Background\nHousehold finance examines consumption, saving, borrowing, insurance and investing. Behavioral mechanisms can help explain deviations between predictions and observed data.\n\n## Forming a hypothesis\nA study could examine whether goal labels affect saving intentions. Account labels are the explanatory variable; deposits or contribution frequency are potential outcomes.\n\n## Study design\nBegin with a literature review, identify a gap, then design a survey or randomized experiment. Define the sample, hypotheses, measures and analysis plan before collecting data.\n\n## Open question\nHow might culture, income and access to financial services change the effects of behavioral interventions?",
+  "topic": "HH",
+  "level": "advanced",
+  "author": "Research prompt",
+  "source": "Ghi chú định hướng học tập — các đề xuất dưới đây là câu hỏi nghiên cứu, chưa phải kết luận thực nghiệm.",
+  "url": "",
+  "published": true,
+  "featured": false,
+  "order": 6,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

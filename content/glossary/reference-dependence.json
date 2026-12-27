@@ -1,0 +1,10 @@
+{
+  "term_en": "Reference dependence",
+  "term_vi": "Sự phụ thuộc điểm tham chiếu",
+  "topic": "BE",
+  "definition_vi": "Giá trị cảm nhận của kết quả phụ thuộc vào mốc so sánh thay vì chỉ mức tài sản cuối cùng.",
+  "definition_en": "Evaluating outcomes relative to a benchmark rather than only their absolute value.",
+  "example_vi": "Một khoản tăng lương có thể gây thất vọng nếu thấp hơn kỳ vọng.",
+  "example_en": "A pay increase feels disappointing when it is below expectations.",
+  "published": true
+}

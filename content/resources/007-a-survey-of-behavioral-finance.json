@@ -1,0 +1,12 @@
+{
+  "title": "A Survey of Behavioral Finance",
+  "by": "Barberis & Thaler · NBER (2002); Handbook (2003)",
+  "kind": "paper",
+  "topic": "BF",
+  "level": "intermediate",
+  "description_vi": "Tổng quan tâm lý nhà đầu tư, giới hạn arbitrage và các ứng dụng trên thị trường.",
+  "description_en": "Investor psychology, limits to arbitrage and applications to financial markets.",
+  "url": "https://www.nber.org/papers/w9222",
+  "published": true,
+  "order": 7
+}

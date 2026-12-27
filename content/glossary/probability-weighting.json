@@ -1,0 +1,10 @@
+{
+  "term_en": "Probability weighting",
+  "term_vi": "Trọng số xác suất",
+  "topic": "BE",
+  "definition_vi": "Xác suất khách quan có thể được chuyển thành trọng số quyết định phi tuyến trong lý thuyết triển vọng.",
+  "definition_en": "Using decision weights that differ from objective probabilities.",
+  "example_vi": "Một xác suất rất nhỏ trúng thưởng có thể gây sức hút lớn.",
+  "example_en": "Giving disproportionate weight to a very unlikely prize.",
+  "published": true
+}

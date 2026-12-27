@@ -1,0 +1,21 @@
+{
+  "id": "sludge",
+  "title_vi": "Ma sát cản trở hành động (sludge): Những ma sát ngăn cản lựa chọn",
+  "title_en": "Sludge: Friction that gets in the way",
+  "summary_vi": "Thủ tục, chi phí thời gian và rào cản tâm lý có thể cản trở những quyết định tài chính tốt.",
+  "summary_en": "Administrative procedures, time costs and psychological barriers can obstruct beneficial decisions.",
+  "body_vi": "## Khái niệm chính\nSludge mô tả các ma sát gây khó khăn cho một hành động, chẳng hạn biểu mẫu phức tạp, quy trình nhiều bước hoặc thông tin khó hiểu. Không phải mọi ma sát đều có hại: một bước xác nhận có thể giúp ngăn sai sót.\n\n## Ví dụ minh họa\nMột hộ gia đình đủ điều kiện hưởng trợ cấp nhưng không hoàn thành thủ tục vì không biết cần giấy tờ nào. Việc giảm ma sát hành chính có thể giúp họ tiếp cận dịch vụ.\n\n## Câu hỏi mở\nCó thể đo lường chi phí thời gian và chi phí tâm lý của thủ tục tài chính như thế nào?",
+  "body_en": "## Key idea\nSludge describes friction that makes an action difficult, such as complicated forms, multi-step procedures or confusing information. Not every friction is harmful: a confirmation step can prevent errors.\n\n## Example\nAn eligible household fails to claim a benefit because the documentation requirements are unclear. Reducing unnecessary administrative friction may improve access.\n\n## Open question\nHow can we measure time and psychological costs in financial procedures?",
+  "topic": "HH",
+  "level": "foundation",
+  "author": "Sunstein (2022)",
+  "source": "Sunstein, C. R. (2022). Sludge Audits. Behavioural Public Policy, 6(4), 654–673.",
+  "url": "https://doi.org/10.1017/bpp.2019.32",
+  "published": true,
+  "featured": false,
+  "order": 5,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

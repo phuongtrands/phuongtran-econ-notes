@@ -1,0 +1,10 @@
+{
+  "term_en": "Choice architecture",
+  "term_vi": "Kiến trúc lựa chọn",
+  "topic": "BE",
+  "definition_vi": "Cách tổ chức môi trường quyết định, gồm thứ tự, mặc định và cách trình bày.",
+  "definition_en": "The design of a decision environment, including order, defaults and presentation.",
+  "example_vi": "Đặt lựa chọn tiết kiệm tự động ở vị trí dễ tiếp cận.",
+  "example_en": "Making automatic savings enrollment easy to access.",
+  "published": true
+}

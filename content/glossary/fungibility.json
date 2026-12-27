@@ -1,0 +1,10 @@
+{
+  "term_en": "Fungibility",
+  "term_vi": "Tính hoán đổi của tiền",
+  "topic": "BE",
+  "definition_vi": "Theo mô hình chuẩn, các đơn vị tiền có cùng giá trị có thể thay thế nhau; hạch toán tinh thần có thể làm hành vi lệch khỏi nguyên tắc này.",
+  "definition_en": "The property that equal amounts of money are interchangeable in standard economic models.",
+  "example_vi": "Tiền thưởng và tiền lương có cùng mệnh giá nhưng được chi tiêu khác nhau.",
+  "example_en": "A bonus and salary have the same purchasing power.",
+  "published": true
+}

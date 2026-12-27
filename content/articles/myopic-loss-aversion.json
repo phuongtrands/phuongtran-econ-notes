@@ -1,0 +1,21 @@
+{
+  "id": "myopic-loss-aversion",
+  "title_vi": "Ác cảm mất mát thiển cận (Myopic Loss Aversion)",
+  "title_en": "Myopic loss aversion",
+  "summary_vi": "Khi nỗi sợ thua lỗ kết hợp với việc đánh giá kết quả đầu tư quá thường xuyên.",
+  "summary_en": "When loss aversion combines with frequent evaluation of investment outcomes.",
+  "body_vi": "## Khái niệm chính\nMyopic loss aversion kết hợp ác cảm mất mát và việc đánh giá danh mục đầu tư thường xuyên. Khi khoảng thời gian đánh giá ngắn, nhà đầu tư có thể trải nghiệm nhiều giai đoạn thua lỗ hơn, kể cả khi mục tiêu đầu tư dài hạn không đổi.\n\n## Ví dụ minh họa\nHai người cùng sở hữu một tài sản có biến động. Người A kiểm tra giá mỗi ngày, trong khi người B đánh giá theo kỳ dài hơn. A có thể cảm thấy căng thẳng hơn trước những đợt giảm ngắn hạn. Ví dụ này không có nghĩa kiểm tra ít hơn luôn tốt hay mọi tài sản sẽ tăng trưởng.\n\n## Ý nghĩa nghiên cứu\nTần suất cung cấp phản hồi có thể ảnh hưởng đến mức độ chấp nhận rủi ro. Benartzi và Thaler sử dụng mô phỏng để đề xuất một lời giải thích hành vi cho equity premium puzzle.\n\n## Câu hỏi mở\nCác ứng dụng hiển thị lợi nhuận theo ngày, tháng hoặc năm tác động như thế nào đến hành vi nhà đầu tư?",
+  "body_en": "## Key idea\nMyopic loss aversion combines loss aversion with frequent evaluation of a portfolio. Short evaluation intervals can expose investors to more loss periods even when their long-term objectives remain unchanged.\n\n## Example\nTwo people hold the same volatile asset. One checks its price daily and the other evaluates outcomes over longer intervals. The first may experience a stronger reaction to short-term declines. This does not imply that less frequent checking is always better or that all assets will appreciate.\n\n## Research implications\nFeedback frequency can affect willingness to bear risk. Benartzi and Thaler use simulations to propose a behavioral explanation for the equity premium puzzle.\n\n## Open question\nHow do daily, monthly or yearly return displays influence investor behavior?",
+  "topic": "BF",
+  "level": "intermediate",
+  "author": "Benartzi & Thaler (1995)",
+  "source": "Benartzi, S., & Thaler, R. H. (1995). Myopic Loss Aversion and the Equity Premium Puzzle. The Quarterly Journal of Economics, 110(1), 73–92.",
+  "url": "https://doi.org/10.2307/2118511",
+  "published": true,
+  "featured": false,
+  "order": 2,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

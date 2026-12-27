@@ -1,0 +1,10 @@
+{
+  "term_en": "Risk aversion",
+  "term_vi": "Ác cảm rủi ro",
+  "topic": "BE",
+  "definition_vi": "Trong mô hình hữu dụng kỳ vọng, xu hướng thích kết quả chắc chắn hơn một lựa chọn rủi ro có cùng giá trị kỳ vọng.",
+  "definition_en": "Preferring a certain outcome to a risky lottery with the same expected value.",
+  "example_vi": "Ưu tiên nhận chắc chắn 100 thay vì nhận 0 hoặc 200 với xác suất ngang nhau.",
+  "example_en": "Preferring a guaranteed payment over an equal-expected-value gamble.",
+  "published": true
+}

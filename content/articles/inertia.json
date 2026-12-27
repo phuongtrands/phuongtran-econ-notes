@@ -1,0 +1,21 @@
+{
+  "id": "inertia",
+  "title_vi": "Quán tính quyết định: Vì sao chúng ta giữ nguyên lựa chọn cũ?",
+  "title_en": "Inertia: Why do we stick with existing choices?",
+  "summary_vi": "Quán tính quyết định, phương án mặc định và sự trì hoãn thay đổi.",
+  "summary_en": "Decision inertia, defaults and delays in switching.",
+  "body_vi": "## Khái niệm chính\nInertia (quán tính) là xu hướng duy trì lựa chọn hiện tại thay vì chủ động thay đổi. Nó có thể xuất phát từ sự trì hoãn, thói quen, chi phí tìm kiếm thông tin hoặc nhiều yếu tố khác.\n\n## Ví dụ minh họa\nMột người tiếp tục sử dụng gói dịch vụ cũ dù có gói phù hợp hơn vì việc so sánh và chuyển đổi mất thời gian.\n\n## Ứng dụng\nThiết kế mặc định trong các chương trình tiết kiệm có thể làm giảm số bước cần thiết để tham gia. Cần phân biệt giữa việc giúp người dùng thực hiện mục tiêu của họ và việc lợi dụng quán tính.\n\n## Câu hỏi mở\nKhi nào việc đặt phương án mặc định hỗ trợ phúc lợi của người lựa chọn?",
+  "body_en": "## Key idea\nInertia is the tendency to retain a current option rather than actively switch. It can arise from procrastination, habits, information-search costs or other factors.\n\n## Example\nSomeone keeps an old service plan because comparing and switching options is time-consuming.\n\n## Application\nDefault enrollment in savings programs can reduce the steps needed to participate. We should distinguish helping users meet their goals from exploiting inertia.\n\n## Open question\nWhen does a default option improve the welfare of decision-makers?",
+  "topic": "BE",
+  "level": "foundation",
+  "author": "Madrian & Shea (2001)",
+  "source": "Madrian, B. C., & Shea, D. F. (2001). The Power of Suggestion: Inertia in 401(k) Participation and Savings Behavior.",
+  "url": "https://doi.org/10.1162/003355301753265543",
+  "published": true,
+  "featured": false,
+  "order": 4,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

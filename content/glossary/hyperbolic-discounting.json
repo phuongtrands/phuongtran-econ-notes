@@ -1,0 +1,10 @@
+{
+  "term_en": "Hyperbolic discounting",
+  "term_vi": "Chiết khấu hyperbolic",
+  "topic": "BE",
+  "definition_vi": "Mô hình chiết khấu thời gian trong đó mức giảm giá trị theo độ trễ không có tỷ lệ cố định như chiết khấu mũ.",
+  "definition_en": "Discounting future outcomes using a function whose implied discount rate declines with delay.",
+  "example_vi": "Một cá nhân chọn phần thưởng nhỏ ngay hôm nay nhưng ưu tiên phần thưởng lớn khi cả hai đều ở tương lai.",
+  "example_en": "Preferring an immediate reward but changing preferences for later dates.",
+  "published": true
+}

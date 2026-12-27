@@ -1,0 +1,10 @@
+{
+  "term_en": "Representativeness heuristic",
+  "term_vi": "Lối tắt nhận thức dựa trên tính đại diện",
+  "topic": "BE",
+  "definition_vi": "Phán đoán xác suất dựa trên mức độ tương đồng với một hình mẫu thay vì đủ bằng chứng thống kê.",
+  "definition_en": "Judging likelihood by similarity to a stereotype, sometimes neglecting base rates.",
+  "example_vi": "Đánh giá công ty có vẻ đổi mới chắc chắn sẽ tăng trưởng cao.",
+  "example_en": "Inferring a person’s occupation from a description alone.",
+  "published": true
+}

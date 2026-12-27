@@ -1,0 +1,201 @@
+# Pages CMS free configuration. Sign in to https://app.pagescms.org with GitHub.
+media:
+  input: uploads
+  output: /uploads
+  extensions: [jpg, jpeg, png, webp, gif]
+  maxsize: 5MB
+  rename: safe
+content:
+  - name: articles
+    label: Bài viết / Articles
+    type: collection
+    path: content/articles
+    format: json
+    filename: '{id}.json'
+    subfolders: false
+    view:
+      primary: title_vi
+      fields: [title_vi, title_en, topic, published, date]
+      sort: [date, title_vi, title_en]
+      search: [title_vi, title_en, author, summary_vi, summary_en]
+    create:
+      label: Thêm bài viết
+    fields:
+      - name: id
+        label: Mã đường dẫn / URL slug
+        type: string
+        required: true
+        description: 'Tên duy nhất, không dấu, chỉ dùng a-z, 0-9 và dấu gạch nối; ví dụ: present-bias. Không đổi sau khi xuất bản.'
+        pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'
+      - name: title_vi
+        label: Tiêu đề tiếng Việt
+        type: string
+        required: true
+      - name: title_en
+        label: English title
+        type: string
+      - name: topic
+        label: Lĩnh vực / Topic
+        type: select
+        default: BE
+        required: true
+        options:
+          values:
+            - { value: BE, label: Kinh tế học hành vi / Behavioral economics }
+            - { value: BF, label: Tài chính hành vi / Behavioral finance }
+            - { value: HH, label: Tài chính hộ gia đình / Household finance }
+            - { value: Method, label: Phương pháp nghiên cứu / Research methods }
+      - name: level
+        label: Trình độ / Level
+        type: select
+        default: foundation
+        required: true
+        options:
+          values:
+            - { value: foundation, label: Nền tảng / Foundational }
+            - { value: intermediate, label: Trung cấp / Intermediate }
+            - { value: advanced, label: Nâng cao / Advanced }
+      - name: summary_vi
+        label: Tóm tắt tiếng Việt
+        type: text
+      - name: summary_en
+        label: English summary
+        type: text
+      - name: body_vi
+        label: Nội dung tiếng Việt
+        type: rich-text
+        options:
+          format: markdown
+      - name: body_en
+        label: English article
+        type: rich-text
+        options:
+          format: markdown
+      - name: author
+        label: Tác giả tài liệu / Reference author
+        type: string
+        description: Ví dụ Thaler (1999). Có thể để trống đối với bài ghi chép cá nhân.
+      - name: source
+        label: Trích dẫn đầy đủ / Citation
+        type: text
+        description: Ghi tác giả, năm, tên bài báo hoặc sách, tạp chí và số trang nếu có.
+      - name: url
+        label: DOI hoặc URL nguồn
+        type: string
+      - name: date
+        label: Ngày đăng / Publication date
+        type: date
+      - name: cover
+        label: Ảnh minh họa / Cover image
+        type: image
+      - name: cover_alt_vi
+        label: Mô tả ảnh tiếng Việt
+        type: string
+      - name: cover_alt_en
+        label: English image description
+        type: string
+      - name: featured
+        label: Bài nổi bật / Featured
+        type: boolean
+        default: false
+      - name: order
+        label: Thứ tự ưu tiên / Manual order
+        type: number
+        description: Số nhỏ hơn được xếp trước nếu chưa có ngày đăng; có thể để trống.
+      - name: published
+        label: Xuất bản / Published
+        type: boolean
+        default: false
+        description: 'Bật khi nội dung cả hai ngôn ngữ đã đầy đủ. Tắt để ẩn khỏi website. Với GitHub công khai, bản nháp và lịch sử Git vẫn có thể bị xem.'
+  - name: glossary
+    label: Thuật ngữ / Glossary
+    type: collection
+    path: content/glossary
+    format: json
+    filename: '{term_en}.json'
+    subfolders: false
+    create:
+      label: Thêm thuật ngữ
+    view:
+      primary: term_en
+      fields: [term_en, term_vi, topic, published]
+      sort: [term_en, term_vi]
+      search: [term_en, term_vi, definition_vi, definition_en]
+    fields:
+      - { name: term_en, label: English term, type: string, required: true }
+      - { name: term_vi, label: Thuật ngữ tiếng Việt, type: string, required: true }
+      - name: topic
+        label: Lĩnh vực / Topic
+        type: select
+        required: true
+        default: BE
+        options:
+          values:
+            - { value: BE, label: Kinh tế học hành vi / Behavioral economics }
+            - { value: BF, label: Tài chính hành vi / Behavioral finance }
+            - { value: HH, label: Tài chính hộ gia đình / Household finance }
+            - { value: DE, label: Kinh tế học phát triển hành vi / Behavioral development economics }
+            - { value: Method, label: Phương pháp nghiên cứu / Research methods }
+      - { name: definition_vi, label: Định nghĩa tiếng Việt, type: text }
+      - { name: definition_en, label: English definition, type: text }
+      - { name: example_vi, label: Ví dụ tiếng Việt, type: text }
+      - { name: example_en, label: English example, type: text }
+      - { name: published, label: Xuất bản / Published, type: boolean, default: false }
+  - name: resources
+    label: Tài liệu / Resources
+    type: collection
+    path: content/resources
+    format: json
+    filename: '{year}-{month}-{day}-{primary}.json'
+    subfolders: false
+    create:
+      label: Thêm nguồn học tập
+    view:
+      primary: title
+      fields: [title, kind, topic, published]
+      sort: [title, kind, topic]
+      search: [title, by, description_vi, description_en]
+    fields:
+      - { name: title, label: Tên tài liệu gốc / Title, type: string, required: true }
+      - { name: by, label: Tác giả hoặc đơn vị / Author or institution, type: string }
+      - name: kind
+        label: Loại tài liệu / Format
+        type: select
+        required: true
+        default: paper
+        options:
+          values:
+            - { value: paper, label: Bài báo và chương sách / Papers and chapters }
+            - { value: book, label: Sách / Books }
+            - { value: guide, label: BE Guide }
+            - { value: course, label: Khóa học / Courses }
+            - { value: video, label: YouTube }
+            - { value: podcast, label: Podcast }
+            - { value: report, label: Báo cáo và dữ liệu / Reports and data }
+      - name: topic
+        label: Lĩnh vực / Topic
+        type: select
+        required: true
+        default: BE
+        options:
+          values:
+            - { value: BE, label: Kinh tế học hành vi / Behavioral economics }
+            - { value: BF, label: Tài chính hành vi / Behavioral finance }
+            - { value: HH, label: Tài chính hộ gia đình / Household finance }
+            - { value: DE, label: Kinh tế học phát triển hành vi / Behavioral development economics }
+            - { value: Method, label: Phương pháp nghiên cứu / Research methods }
+      - name: level
+        label: Trình độ / Level
+        type: select
+        default: foundation
+        required: true
+        options:
+          values:
+            - { value: foundation, label: Nền tảng / Foundational }
+            - { value: intermediate, label: Trung cấp / Intermediate }
+            - { value: advanced, label: Nâng cao / Advanced }
+      - { name: description_vi, label: Mô tả tiếng Việt, type: text }
+      - { name: description_en, label: English description, type: text }
+      - { name: url, label: DOI hoặc URL nguồn, type: string }
+      - { name: order, label: Thứ tự ưu tiên / Manual order, type: number }
+      - { name: published, label: Xuất bản / Published, type: boolean, default: false }

@@ -1,0 +1,21 @@
+{
+  "id": "mental-accounting",
+  "title_vi": "Hạch toán tinh thần: Vì sao tiền không phải lúc nào cũng như nhau?",
+  "title_en": "Mental accounting: Why money is not always the same",
+  "summary_vi": "Cách chúng ta gán nhãn cho tiền, lập ngân sách tinh thần và đánh giá các khoản chi tiêu.",
+  "summary_en": "How people label money, create mental budgets and evaluate spending.",
+  "body_vi": "## Khái niệm chính\nMental accounting (hạch toán tinh thần) mô tả cách con người phân loại, theo dõi và đánh giá các hoạt động tài chính trong những tài khoản tinh thần khác nhau. Tiền thưởng, tiền lương và tiền tiết kiệm có thể được đối xử khác nhau dù có cùng giá trị.\n\n## Một ví dụ\nMột người có khoản thưởng 2 triệu đồng có thể sẵn sàng mua món đồ xa xỉ, nhưng lại cân nhắc rất lâu nếu phải chi cùng số tiền từ lương tháng. Đây là ví dụ minh họa cho cách nguồn gốc của tiền ảnh hưởng đến quyết định chi tiêu.\n\n## Ứng dụng vào tài chính hộ gia đình\nPhân chia ngân sách có thể hỗ trợ tự kiểm soát, nhưng cũng có thể làm giảm hiệu quả phân bổ nguồn lực. Điều cần nghiên cứu là trong điều kiện nào một tài khoản tinh thần giúp người tiêu dùng đạt mục tiêu, và khi nào nó dẫn tới lựa chọn bất lợi.\n\n## Câu hỏi mở\nViệc gắn nhãn một khoản tiết kiệm theo mục tiêu (học tập, nghỉ hưu, dự phòng) có làm thay đổi khả năng duy trì khoản tiết kiệm đó không?",
+  "body_en": "## Key idea\nMental accounting describes the cognitive processes by which people categorize, track and evaluate financial activity. Bonuses, salaries and savings may be treated differently even when they have equal monetary value.\n\n## Example\nSomeone receiving a VND 2 million bonus may readily purchase a luxury item yet hesitate to spend the same amount from regular monthly income. This illustrates how the source of money can affect spending choices.\n\n## Application to household finance\nBudget categories can support self-control, but can also limit efficient resource allocation. Research can examine when mental accounts help consumers meet their goals and when they lead to costly choices.\n\n## Open question\nDoes labeling a savings account for education, retirement or emergencies affect saving persistence?",
+  "topic": "BE",
+  "level": "foundation",
+  "author": "Thaler (1999)",
+  "source": "Thaler, R. H. (1999). Mental Accounting Matters. Journal of Behavioral Decision Making, 12(3), 183–206.",
+  "url": "https://bear.warrington.ufl.edu/brenner/mar7588/Papers/thaler-jbdm1999.pdf",
+  "published": true,
+  "featured": true,
+  "order": 1,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

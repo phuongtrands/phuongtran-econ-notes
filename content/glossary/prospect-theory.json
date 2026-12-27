@@ -1,0 +1,10 @@
+{
+  "term_en": "Prospect theory",
+  "term_vi": "Lý thuyết triển vọng",
+  "topic": "BE",
+  "definition_vi": "Mô hình quyết định dưới rủi ro dựa trên kết quả tương đối so với điểm tham chiếu và trọng số xác suất.",
+  "definition_en": "A descriptive model of choice under risk involving reference points, value functions and decision weights.",
+  "example_vi": "Một khoản lỗ so với mục tiêu được đánh giá khác với khoản lãi cùng độ lớn.",
+  "example_en": "Evaluating a gamble as gains and losses relative to a starting point.",
+  "published": true
+}

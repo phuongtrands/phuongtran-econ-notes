@@ -1,0 +1,10 @@
+{
+  "term_en": "Treatment effect",
+  "term_vi": "Hiệu ứng can thiệp",
+  "topic": "Method",
+  "definition_vi": "Chênh lệch kết quả do một can thiệp gây ra, so với kết quả phản thực dưới các giả định nhận dạng thích hợp.",
+  "definition_en": "The causal effect of receiving a treatment relative to a comparison condition.",
+  "example_vi": "Ước lượng tác động của thông báo mặc định lên tỷ lệ đăng ký.",
+  "example_en": "Comparing saving outcomes between randomized groups.",
+  "published": true
+}

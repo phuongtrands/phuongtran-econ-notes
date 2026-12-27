@@ -1,0 +1,10 @@
+{
+  "term_en": "Limits to arbitrage",
+  "term_vi": "Giới hạn của kinh doanh chênh lệch giá",
+  "topic": "BF",
+  "definition_vi": "Rủi ro, chi phí và hạn chế thị trường có thể khiến nhà đầu tư khó sửa sai lệch định giá.",
+  "definition_en": "Risks and costs that prevent arbitrageurs from fully correcting mispricing.",
+  "example_vi": "Một nhà đầu tư tin tài sản bị định giá cao nhưng không thể bán khống an toàn.",
+  "example_en": "A mispriced asset may become even more mispriced before converging.",
+  "published": true
+}

@@ -1,0 +1,10 @@
+{
+  "term_en": "Internal validity",
+  "term_vi": "Giá trị nội tại",
+  "topic": "Method",
+  "definition_vi": "Mức độ thiết kế và dữ liệu cho phép quy kết một tác động nhân quả trong bối cảnh nghiên cứu.",
+  "definition_en": "The credibility of causal conclusions within the study setting.",
+  "example_vi": "Kiểm tra liệu khác biệt giữa nhóm thử nghiệm và đối chứng đến từ can thiệp hay yếu tố gây nhiễu.",
+  "example_en": "Randomization can reduce confounding in the comparison of outcomes.",
+  "published": true
+}

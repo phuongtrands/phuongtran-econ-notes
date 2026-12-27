@@ -1,0 +1,8 @@
+{
+  "name": "phuongtran-econ-notes",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Bilingual academic notes and Pages CMS content repository",
+  "scripts": { "build": "node scripts/build.cjs", "test": "node scripts/test.cjs" },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "behavioral-policy",
+  "title_vi": "Kinh tế học hành vi và chính sách công: Góc nhìn thực dụng",
+  "title_en": "Behavioral economics and public policy: A pragmatic perspective",
+  "summary_vi": "Từ sai lệch hành vi đến lựa chọn công cụ chính sách và đánh giá phúc lợi.",
+  "summary_en": "From behavioral deviations to policy tools and welfare evaluation.",
+  "body_vi": "## Ý tưởng chính\nChetty (2015) đề xuất xem xét các mô hình hành vi qua giá trị của chúng đối với phân tích chính sách, thay vì chỉ tranh luận về giả định duy lý.\n\n## Ứng dụng\nMột mô hình mở rộng có thể giúp xác định công cụ chính sách mới, cải thiện dự báo tác động và thay đổi cách đánh giá phúc lợi. Ví dụ, thiết kế tiết kiệm mặc định có thể ảnh hưởng đến mức tham gia dù ưu đãi tài chính không đổi.\n\n## Câu hỏi nghiên cứu\nLàm thế nào để phân biệt lựa chọn do thiếu thông tin với lựa chọn phản ánh sở thích thật sự của hộ gia đình?",
+  "body_en": "## Key idea\nChetty (2015) proposes evaluating behavioral models by their usefulness for policy analysis, rather than focusing only on whether rationality assumptions hold.\n\n## Application\nAn expanded model may identify new policy tools, improve predictions and alter welfare evaluation. For instance, savings defaults may affect participation even when monetary incentives remain unchanged.\n\n## Research question\nHow can researchers distinguish choices caused by limited information from those reflecting households’ genuine preferences?",
+  "topic": "BE",
+  "level": "foundation",
+  "author": "Chetty (2015)",
+  "source": "Chetty, R. (2015). Behavioral Economics and Public Policy: A Pragmatic Perspective. American Economic Review, 105(5), 1–33.",
+  "url": "https://doi.org/10.1257/aer.p20151108",
+  "published": true,
+  "featured": false,
+  "order": 7,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Behavioral Economics",
+  "by": "Mullainathan & Thaler · NBER Working Paper 7948 (2000)",
+  "kind": "paper",
+  "topic": "BE",
+  "level": "foundation",
+  "description_vi": "Bài tổng quan ngắn về các giới hạn nhận thức, ý chí và lợi ích cá nhân.",
+  "description_en": "A concise overview of bounds on rationality, willpower and self-interest.",
+  "url": "https://www.nber.org/papers/w7948",
+  "published": true,
+  "order": 5
+}

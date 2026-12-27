@@ -1,0 +1,21 @@
+{
+  "id": "loss-aversion",
+  "title_vi": "Ác cảm mất mát: Mất mát và lợi ích không đối xứng",
+  "title_en": "Loss aversion: The asymmetry of gains and losses",
+  "summary_vi": "Vì sao cảm nhận về khoản mất có thể mạnh hơn cảm nhận về một khoản được tương đương.",
+  "summary_en": "Why an equal-sized loss may feel more consequential than a gain.",
+  "body_vi": "## Khái niệm chính\nTrong lý thuyết triển vọng, kết quả thường được đánh giá theo một điểm tham chiếu. Một khoản mất có thể tác động mạnh hơn khoản được cùng độ lớn. Mức độ phản ứng phụ thuộc vào bối cảnh và cách đo lường; không nên coi một tỷ lệ cụ thể là quy luật bất biến.\n\n## Ví dụ minh họa\nNếu tìm thấy 100.000 đồng, bạn có thể vui. Nếu đánh mất 100.000 đồng, cảm giác khó chịu có thể mạnh hơn niềm vui khi tìm thấy.\n\n## Câu hỏi mở\nĐiểm tham chiếu và cách trình bày thông tin có ảnh hưởng ra sao đến quyết định tiết kiệm của hộ gia đình?",
+  "body_en": "## Key idea\nIn prospect theory, outcomes are evaluated relative to a reference point. A loss may have a greater impact than a gain of equal size. The magnitude is context-dependent and should not be treated as a universal fixed ratio.\n\n## Example\nFinding VND 100,000 may feel pleasant; losing the same amount may feel more upsetting.\n\n## Open question\nHow do reference points and the framing of information affect household saving choices?",
+  "topic": "BE",
+  "level": "foundation",
+  "author": "Kahneman & Tversky (1979)",
+  "source": "Kahneman, D., & Tversky, A. (1979). Prospect Theory: An Analysis of Decision under Risk. Econometrica, 47(2), 263–291.",
+  "url": "https://doi.org/10.2307/1914185",
+  "published": true,
+  "featured": false,
+  "order": 3,
+  "date": "",
+  "cover": "",
+  "cover_alt_vi": "",
+  "cover_alt_en": ""
+}

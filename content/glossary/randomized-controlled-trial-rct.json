@@ -1,0 +1,10 @@
+{
+  "term_en": "Randomized controlled trial (RCT)",
+  "term_vi": "Thử nghiệm đối chứng ngẫu nhiên",
+  "topic": "Method",
+  "definition_vi": "Thiết kế phân bổ ngẫu nhiên đối tượng vào các nhóm để ước lượng tác động của can thiệp.",
+  "definition_en": "An experiment assigning units at random to treatment and comparison groups.",
+  "example_vi": "So sánh hai nhóm được nhận hoặc không nhận lời nhắc tiết kiệm.",
+  "example_en": "Randomly assigning households to receive or not receive savings reminders.",
+  "published": true
+}
