@@ -1,39 +1,20 @@
-name: Import and publish academic website
+name: Publish academic website
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
-  import:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-      - name: Import prepared CMS project
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ -f .pages.yml ]; then exit 0; fi
-          unzip -q phuongtran-econ-notes-cms.zip -x ".github/*" "dist/*"
-          test -f .pages.yml
-          test -f scripts/build.cjs
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- .pages.yml .gitignore README.md package.json netlify.toml content scripts src uploads
-          git rm -- phuongtran-econ-notes-cms.zip
-          git commit -m "Import bilingual academic website and Pages CMS content"
-          git push origin HEAD:main
   build:
-    needs: import
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: read
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -44,14 +25,11 @@ jobs:
         with:
           path: dist
   deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
