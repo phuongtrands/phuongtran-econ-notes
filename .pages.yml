@@ -180,9 +180,8 @@ content:
         options:
           values:
             - { value: BE, label: Kinh tế học hành vi / Behavioral economics }
-            - { value: BF, label: Tài chính hành vi / Behavioral finance }
-            - { value: HH, label: Tài chính hộ gia đình / Household finance }
-            - { value: DE, label: Kinh tế học phát triển hành vi / Behavioral development economics }
+            - { value: HF, label: Tài chính hộ gia đình / Household finance }
+            - { value: DE, label: Kinh tế phát triển / Development Economics}
             - { value: Method, label: Phương pháp nghiên cứu / Research methods }
       - name: level
         label: Trình độ / Level
